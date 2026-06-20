@@ -1,0 +1,310 @@
+/* ==================================
+   APP BACKGROUND
+================================== */
+
+.stApp {
+    background: linear-gradient(135deg,#0f172a,#1e293b);
+}
+
+
+/* ==================================
+   HEADINGS
+================================== */
+
+h1{
+    color:white !important;
+    text-align:center;
+}
+
+h2,h3{
+    color:#e2e8f0 !important;
+}
+
+/* ==================================
+   CUSTOM CONFIDENCE BOX
+================================== */
+
+.confidence-box{
+
+    margin-top:15px;
+    margin-bottom:15px;
+}
+
+.confidence-label{
+
+    color:#cbd5e1;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    margin-bottom:10px;
+}
+
+.confidence-value{
+
+    font-size:40px;
+
+    font-weight:800;
+
+    color:#ffffff;
+
+    line-height:1;
+
+    letter-spacing:-2px;
+
+    text-shadow:
+        0 0 12px rgba(96,165,250,0.8),
+        0 0 30px rgba(96,165,250,0.5);
+}
+/* ==================================
+   SUBMIT BUTTON CONTAINER
+================================== */
+
+div[data-testid="stFormSubmitButton"] {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+
+/* ==================================
+   PREDICT BUTTON
+================================== */
+
+div[data-testid="stFormSubmitButton"] > button {
+
+    width: 380px;
+    height: 65px;
+
+    background: linear-gradient(
+        135deg,
+        #3b82f6,
+        #8b5cf6
+    );
+
+    color: white;
+
+    border: none;
+    border-radius: 15px;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    box-shadow:
+        0px 4px 20px rgba(139, 92, 246, 0.35);
+
+    transition: all 0.3s ease;
+}
+
+
+/* Button Text */
+
+div[data-testid="stFormSubmitButton"] button p {
+    font-size: 16px !important;
+    font-weight: 700 !important;
+}
+
+
+/* Hover Effect */
+
+div[data-testid="stFormSubmitButton"] > button:hover {
+
+    transform: translateY(-2px);
+
+    filter: brightness(1.08);
+
+    box-shadow:
+        0px 6px 25px rgba(139,92,246,0.50);
+}
+
+
+/* Click Effect */
+
+div[data-testid="stFormSubmitButton"] > button:active {
+    transform: scale(0.98);
+}
+
+
+/* ==================================
+   SUCCESS RESULT CARD
+================================== */
+
+.success-card{
+
+    background: linear-gradient(
+        135deg,
+        rgba(16,185,129,0.25),
+        rgba(5,150,105,0.15)
+    );
+
+    border-left: 5px solid #10b981;
+
+    padding:18px;
+
+    border-radius:15px;
+
+    color:#4ade80;
+
+    font-size:22px;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+}
+
+
+/* ==================================
+   DANGER RESULT CARD
+================================== */
+
+.danger-card{
+
+    background: linear-gradient(
+        135deg,
+        rgba(239,68,68,0.25),
+        rgba(127,29,29,0.15)
+    );
+
+    border-left:5px solid #ef4444;
+
+    padding:18px;
+
+    border-radius:15px;
+
+    color:#f87171;
+
+    font-size:22px;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+}
+
+
+/* ==================================
+   MODEL TITLE
+================================== */
+
+.model-title{
+
+    font-size:34px;
+
+    font-weight:700;
+
+    color:white;
+
+    margin-bottom:20px;
+
+    padding-bottom:10px;
+
+    border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+/* ==================================
+   CONFIDENCE CARDS
+================================== */
+
+.confidence-high{
+    background: linear-gradient(
+        135deg,
+        rgba(16,185,129,0.25),
+        rgba(5,150,105,0.15)
+    );
+
+    border-left:5px solid #10b981;
+
+    padding:18px;
+    border-radius:15px;
+
+    color:#4ade80;
+    font-size:16px;
+    font-weight:600;
+
+    margin-top:15px;
+}
+
+.confidence-medium{
+    background: linear-gradient(
+        135deg,
+        rgba(245,158,11,0.25),
+        rgba(180,83,9,0.15)
+    );
+
+    border-left:5px solid #f59e0b;
+
+    padding:18px;
+    border-radius:15px;
+
+    color:#fbbf24;
+    font-size:16px;
+    font-weight:600;
+
+    margin-top:15px;
+}
+
+.confidence-low{
+    background: linear-gradient(
+        135deg,
+        rgba(59,130,246,0.25),
+        rgba(30,64,175,0.15)
+    );
+
+    border-left:5px solid #3b82f6;
+
+    padding:18px;
+    border-radius:15px;
+
+    color:#60a5fa;
+    font-size:16px;
+    font-weight:600;
+
+    margin-top:15px;
+}
+
+/* ==================================
+   FINAL ASSESSMENT
+================================== */
+
+.final-title{
+    font-size:32px;
+    font-weight:700;
+    color:white;
+    margin-bottom:20px;
+}
+
+/* ==================================
+   GEMINI AI CARD
+================================== */
+
+.ai-card{
+
+    background: linear-gradient(
+        135deg,
+        rgba(139,92,246,0.18),
+        rgba(59,130,246,0.12)
+    );
+
+    border-left: 5px solid #8b5cf6;
+
+    border-radius: 18px;
+
+    padding: 25px;
+
+    margin-top: 15px;
+
+    color: #e2e8f0;
+
+    line-height: 1.8;
+}
+
+.ai-title{
+
+    font-size: 24px;
+
+    font-weight: 700;
+
+    color: #c4b5fd;
+
+    margin-bottom: 15px;
+}
